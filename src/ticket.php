@@ -31,31 +31,31 @@ class ticket
         $this->status = $status;
     }
 
-    // Récupérer l'identifiant
+  
     public function getId(): int
     {
         return $this->id;
     }
 
-    // Récupérer le titre
+   
     public function getTitle(): string
     {
         return $this->title;
     }
 
-    // Récupérer la priorité
+   
     public function getPriority(): string
     {
         return $this->priority;
     }
 
-    // Récupérer l'état
+    
     public function getStatus(): string
     {
         return $this->status;
     }
 
-    // Afficher les informations du ticket
+    
     public function display(): void
     {
         echo "ID : " . $this->id;
@@ -66,7 +66,7 @@ class ticket
         echo "------------------------" ;
     }
 
-    // Modifier le titre
+   
     public function changeTitle(string $newTitle): void
     {
         if (trim($newTitle) === '') {
