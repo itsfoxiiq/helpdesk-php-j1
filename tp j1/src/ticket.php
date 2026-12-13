@@ -31,42 +31,41 @@ class ticket
         $this->status = $status;
     }
 
-    // Récupérer l'identifiant
+  
     public function getId(): int
     {
         return $this->id;
     }
 
-    // Récupérer le titre
+   
     public function getTitle(): string
     {
         return $this->title;
     }
 
-    // Récupérer la priorité
+   
     public function getPriority(): string
     {
         return $this->priority;
     }
 
-    // Récupérer l'état
+    
     public function getStatus(): string
     {
         return $this->status;
     }
 
-    // Afficher les informations du ticket
+    
     public function display(): void
     {
-        echo "ID : " . $this->id;
-        echo "Titre : " . $this->title;
-        echo "Description : " . $this->description;
-        echo "Priorité : " . $this->priority ;
-        echo "État : " . $this->status ;
-        echo "------------------------" ;
+        echo "ID : " . $this->id . PHP_EOL;
+        echo "Titre : " . $this->title . PHP_EOL;
+        echo "Description : " . $this->description . PHP_EOL;
+        echo "Priorité : " . $this->priority . PHP_EOL;
+        echo "État : " . $this->status . PHP_EOL;
     }
 
-    // Modifier le titre
+   
     public function changeTitle(string $newTitle): void
     {
         if (trim($newTitle) === '') {
