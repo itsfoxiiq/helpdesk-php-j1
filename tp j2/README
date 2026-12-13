@@ -1,0 +1,37 @@
+# Bilan – Jour 2
+
+## 1. Pourquoi un ticket ne doit-il pas hériter de User ?
+
+Un ticket ne doit pas hériter de User car un ticket n'est pas un utilisateur. Il possède simplement une relation avec un utilisateur qui l'a créé et éventuellement avec un technicien.
+
+## 2. Quel est l'intérêt de rendre User abstraite ?
+
+Rendre User abstraite permet de définir les propriétés et les méthodes communes aux utilisateurs sans pouvoir créer directement un utilisateur générique. Il faut créer une classe spécialisée comme Client ou Technician.
+
+## 3. Quelle différence existe-t-il entre une classe abstraite et une interface ?
+
+Une classe abstraite peut contenir des propriétés, un constructeur et des méthodes déjà définies. Une interface définit principalement un contrat que les classes doivent respecter.
+
+## 4. Pourquoi utiliser une interface pour les notifications ?
+
+Une interface permet de définir une méthode commune pour plusieurs classes. Cela permet à Ticket et Comment de produire chacun un message de notification.
+
+## 5. Quel est l'intérêt du polymorphisme dans une application qui doit évoluer ?
+
+Le polymorphisme permet de manipuler plusieurs types d'objets de la même manière. On peut ajouter de nouvelles classes sans modifier les fonctions qui utilisent l'interface commune.
+
+## 6. Pourquoi est-il préférable qu'un service dépende d'une interface plutôt que d'une classe concrète ?
+
+Cela rend le code plus flexible et facilite les modifications. Le service peut fonctionner avec différentes classes tant qu'elles respectent le même contrat.
+
+## 7. Dans quel cas une relation entre objets est-elle préférable à l'héritage ?
+
+Une relation entre objets est préférable lorsqu'un objet utilise ou possède un autre objet sans être de la même catégorie. Par exemple, un ticket est associé à un utilisateur, mais il n'est pas un utilisateur.
+
+## Conclusion
+
+Cette deuxième journée m'a permis d'approfondir la programmation orientée objet en PHP.
+
+J'ai appris à créer des relations entre plusieurs objets, à utiliser l'héritage et les classes abstraites, ainsi qu'à mettre en place des interfaces.
+
+J'ai également compris le fonctionnement du polymorphisme et son intérêt pour rendre une application plus évolutive.
